@@ -1,0 +1,16 @@
+{
+ "id": "AP-2026-0002",
+ "slug": "ajiniyaz-jiyemuratov",
+ "name": "Ajiniyaz Jiyemuratov",
+ "agent": "Ajiniyaz yordamchi",
+ "role": "SAVDO KOMANDIRI",
+ "nom": "HAR TONGNI HISOBOT BILAN BOSHLAYDIGAN",
+ "desc": "Kuniga 1 soatlik hisobotni 5 daqiqaga tushirgani uchun.",
+ "level": "Oltin",
+ "photo": "img/ajiniyaz-jiyemuratov.jpg",
+ "link": "https://t.me/ajiniyaz_ai (shaxsiy agent)",
+ "function": "Telegram'da ishlaydigan shaxsiy AI kotib va biznes yordamchi (Hermes asosida, 10 ta avtomatik vazifa). Har kuni Uzum do'konim savdosi, sof foydasi, qoldig'i va aksiyalarini kuzatadi, tovar tugasa yoki aksiya tugayotgan bo'lsa darhol ogohlantiradi, sharhlarga javob qoralamasi va haftalik raqobat va foyda (ABC) tahlilini beradi. Shuningdek kalendar va namoz eslatmalari, xarajat va kun tizimi (3 ta asosiy ish, Qur'on, kitob, zal) hisobi, Telegram guruhlarimdan muhim xabarlar dayjesti, Instagram uchun kontent ferma va AI ekspertlar bilan maslahatni bajaradi.",
+ "case": "Uzum Market'dagi sumka do'konim («Твой ВЫБОР») va shaxsiy ish kunimni boshqarish uchun. Ertalab 09:00 da bitta xabarda ob-havo, valyuta kursi, uchrashuvlar, namoz vaqtlari, kechagi savdo va \"bugun qaror kerak\" bandlari keladi; kechqurun kun yakuni so'raladi.",
+ "result": "har kuni Uzum kabinetini, kalendarni va Telegram guruhlarni qo'lda tekshirishga ketadigan ~1 soat o'rniga 5 daqiqada bitta xabarni o'qiyman. Agent bilan 270 dan ortiq suhbat bo'ldi va 66 ta avtomatik hisobot yetkazildi.",
+ "date": "20-dekabr 2026"
+}

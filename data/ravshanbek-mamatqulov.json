@@ -1,0 +1,16 @@
+{
+ "id": "AP-2026-0003",
+ "slug": "ravshanbek-mamatqulov",
+ "name": "Ravshanbek Mamatqulov",
+ "agent": "Oy yopish agenti (Dtrade)",
+ "role": "BALANS USTASI",
+ "nom": "OYLIK YOPISHNI 5 DAQIQAGA TUSHIRGAN",
+ "desc": "3 kunlik ishni 5 daqiqaga tushirgani uchun.",
+ "level": "Oltin",
+ "photo": "img/ravshanbek-mamatqulov.jpg",
+ "link": "",
+ "function": "Agent oy oxirida savdo bazasidan yig'ma buxgalteriya provodkalari, Balans va Foyda-zarar hisobotini tayyorlaydi. Raqamlar bir-biriga mos kelishini o'zi tekshiradi va tafovutni ko'rsatadi. Natijani bosh buxgalterga Telegram orqali yuboradi, buxgalter  yoki  bilan tasdiqlaydi. Tasdiqdan keyin agent davrni o'zi yopadi va keyingi oyning boshlang'ich qoldiqlarini yozadi.",
+ "case": "Muddatli to'lov savdo kompaniyasining buxgalteriyasida qo'llanadi. Oyni yopish va moliyaviy hisobotlar tayyorlashda ishlatiladi. Agent ish haqi vedomostini Excel fayl qilib qabul qiladi. Oyning 1–5-kunlarida \"oyni yopish vaqti\" degan eslatma yuboradi.",
+ "result": "Oyni yopish taxminan 5 daqiqada tayyor bo'ladi, qo'lda esa bu 3 kun olardi. Noyabr 2026 oyi agent orqali yopildi va bosh buxgalter Telegramda tasdiqladi.",
+ "date": "20-dekabr 2026"
+}
