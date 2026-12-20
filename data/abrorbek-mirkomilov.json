@@ -9,8 +9,8 @@
  "level": "Oltin",
  "photo": "img/abrorbek-mirkomilov.jpg",
  "link": "https://t.me/montajyor_ai_bot",
- "function": "",
- "case": "",
- "result": "",
+ "function": "Tasklarimni eslab qoladi, research qilish va dasturlashdagi ishlarimni kompyutersiz ham, telefonda ovozli xabar orqali bajarishga yordam beradi.",
+ "case": "Dasturlash va montaj ishlarida yordam beradi. Agent orqali Telegram'ning o'zida turib videolarni montaj qilaman, bitta ovozli xabar bilan dasturlar, bot va veb-saytlarni ham qurish mumkin.",
+ "result": "Avval montajchi 2 kunda qiladigan ishni 2 soatda qilib qo'yish mumkin, ortiqcha qiyinchiliksiz.",
  "date": "20-dekabr 2026"
 }

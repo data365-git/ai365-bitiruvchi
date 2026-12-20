@@ -9,8 +9,8 @@
  "level": "Oltin",
  "photo": "img/baxtiyor-zikrillayev.jpg",
  "link": "https://t.me/my_supportance_bot",
- "function": "",
- "case": "",
+ "function": "Telegramdan yuborgan ovozli xabarim orqali meni tushunib, istalgan loyiha sessiyasida o'zi ish yurita oladi.",
+ "case": "Claude orqali qilingan ko'plab CRM loyihalarining sessiyalari mavjud. Kurs boshlanganidan beri ko'proq ovozli xabarlarni transkriptsiya qilishda ishlatdim. O'tgan hafta nima qilganimni Claude sessiyalari va Telegram chatlaridan topib, holatiga qarab ro'yxat qilib berishida ishlataman.",
  "result": "",
  "date": "20-dekabr 2026"
 }

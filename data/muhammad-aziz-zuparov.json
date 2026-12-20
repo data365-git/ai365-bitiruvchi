@@ -9,8 +9,8 @@
  "level": "Oltin",
  "photo": "img/muhammad-aziz-zuparov.jpg",
  "link": "https://t.me/aziz_agentbot",
- "function": "",
- "case": "",
- "result": "",
+ "function": "Mijozlardan neon yozuv va reklama buyurtmalari bo'yicha ma'lumotlarni qabul qiladi, mahsulot turlari, ranglari, qalinligi va kafolati haqida ma'lumot beradi. Neon mahsulotining o'lchami va turiga qarab taxminiy narxni hisoblaydi hamda tavsiyalar beradi.",
+ "case": "Neon reklama ishlab chiqarish sohasida qo'lladim. Agent mijozlarning savollariga javob berish, buyurtma tafsilotlarini aniqlash va narx hisoblash jarayonini yengillashtirish uchun yasaldi.",
+ "result": "Mijozlarning takroriy savollariga avtomatik javob berish va narxni tez hisoblash imkoniyati yaratildi. Menejerning vaqti tejaladi, ma'lumotlar tartibli taqdim etiladi, mijozlarga tezroq xizmat ko'rsatiladi. Hozircha aniq vaqt va mablag' tejalishi o'lchanmagan.",
  "date": "20-dekabr 2026"
 }
