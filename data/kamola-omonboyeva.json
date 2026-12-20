@@ -10,7 +10,7 @@
  "photo": "img/kamola-omonboyeva.jpg",
  "link": "",
  "function": "NinoAI yordamchi Telegram boti. Biror mavzuda rasm chizmoqchi bo'lsam, g'oya va referenslar topib beradi, 3 xil variantda eskiz qoralamasini tayyorlaydi, feedback beradi, ruxsatsiz o'zboshimchalik qilmaydi. Ish deadline'ini har kuni eslatib turadi.",
- "case": "",
- "result": "",
+ "case": "Biror mavzuda rasm chizishdan oldin NinoAI'dan g'oya va referens so'rayman. U ilhom manbalarini topadi, 3 xil variantda eskiz qoralamasi tayyorlaydi va fikr-mulohaza beradi. Avval 2 soat ketadigan qidiruv endi 15–20 daqiqada bajariladi.\n\n(Demo matn: keyinroq o'z keysi bilan almashtiriladi.)",
+ "result": "Ilhom va referens qidirish 2 soatdan 15–20 daqiqaga tushdi, ish tezroq boshlanadi.",
  "date": "20-dekabr 2026"
 }

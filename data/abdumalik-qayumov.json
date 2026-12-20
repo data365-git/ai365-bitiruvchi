@@ -10,7 +10,7 @@
  "photo": null,
  "link": "",
  "function": "Agentim Sheets'dagi ma'lumotlarni to'g'irlab, Bitrix24 va amoCRM'ga import qilib beradi.",
- "case": "",
+ "case": "Mijoz ma'lumotlari ko'pincha Google Sheets'da noto'g'ri formatda keladi: ismlar, telefon raqamlari, takrorlanishlar. Agentim jadvalni o'qib, xatolarini to'g'irlaydi va Bitrix24 yoki amoCRM'ga import qilib beradi. Qo'lda 1–2 soat ketadigan ish endi 5–10 daqiqada tugaydi.\n\n(Demo matn: keyinroq o'z keysi bilan almashtiriladi.)",
  "result": "Agentim bilan 1-2 soatda qilinadigan ishlarni 5-10 daqiqaga tushira oldim.",
  "date": "20-dekabr 2026"
 }

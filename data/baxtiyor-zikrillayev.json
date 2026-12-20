@@ -11,6 +11,6 @@
  "link": "https://t.me/my_supportance_bot",
  "function": "Telegramdan yuborgan ovozli xabarim orqali meni tushunib, istalgan loyiha sessiyasida o'zi ish yurita oladi.",
  "case": "Claude orqali qilingan ko'plab CRM loyihalarining sessiyalari mavjud. Kurs boshlanganidan beri ko'proq ovozli xabarlarni transkriptsiya qilishda ishlatdim. O'tgan hafta nima qilganimni Claude sessiyalari va Telegram chatlaridan topib, holatiga qarab ro'yxat qilib berishida ishlataman.",
- "result": "",
+ "result": "Haftalik hisobot ovozli xabardan avtomatik tayyorlanadi, vaqt va ishni ovoz bilan boshqarish osonlashdi. Ko'plab CRM loyihalari sessiyalari Claude orqali saqlanib, istalgan paytda davom ettirish mumkin.\n\n(Demo matn: keyinroq aniq natija bilan almashtiriladi.)",
  "date": "20-dekabr 2026"
 }
