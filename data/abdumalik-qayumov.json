@@ -7,7 +7,7 @@
  "nom": "QO‘LI TILLA",
  "desc": "7 ta darsni zargardek puxta o‘tib, mijozlar jadvalini 2 soat emas, 10 daqiqada tartibga solgani uchun.",
  "level": "Oltin",
- "photo": null,
+ "photo": "img/abdumalik-qayumov.jpg",
  "link": "",
  "function": "Agentim Sheets'dagi ma'lumotlarni to'g'irlab, Bitrix24 va amoCRM'ga import qilib beradi.",
  "case": "Mijoz ma'lumotlari ko'pincha Google Sheets'da noto'g'ri formatda keladi: ismlar, telefon raqamlari, takrorlanishlar. Agentim jadvalni o'qib, xatolarini to'g'irlaydi va Bitrix24 yoki amoCRM'ga import qilib beradi. Qo'lda 1–2 soat ketadigan ish endi 5–10 daqiqada tugaydi.\n\n(Demo matn: keyinroq o'z keysi bilan almashtiriladi.)",

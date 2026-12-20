@@ -7,7 +7,7 @@
  "nom": "BIR O‘ZI BUTUN STUDIYA",
  "desc": "Montajchisiz ham kino bo‘ladi: o‘ziga AI studiya qurib, videolarini bir o‘zi tayyorlagani uchun.",
  "level": "Bronza",
- "photo": null,
+ "photo": "img/javohir-hikmatullayev.jpg",
  "link": "",
  "function": "Asosiy yordamchi sifatida ishlatiladi. Desktopda ishlagani uchun vazifa asosan Telegram orqali beriladi, u montaj va Photoshop ishlarini bajarib natijasini yuboradi.",
  "case": "Havaskor montajor o'rnini to'liq bosdi. Hozir to'liq Claude montaj qilib beradigan profil ochyapman: GPT rasm generatsiya qiladi, Claude animatsiya qildiradi, ElevenLabs orqali ovoz qilib, tayyor video holatiga keltiradi.",

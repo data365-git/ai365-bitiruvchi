@@ -7,7 +7,7 @@
  "nom": "TELESKOPDEK O‘TKIR KO‘Z",
  "desc": "Yulduzlarni diqqat bilan kuzatgandek, reklama puli va u keltirgan savdoni bir ekranga yig‘gani uchun.",
  "level": "Oltin",
- "photo": null,
+ "photo": "img/abdurahim-ergashov.jpg",
  "link": "",
  "function": "Meta reklama va Sales ma'lumotlarini bitta dashboardga yig'adi.",
  "case": "Target bo'yicha raqamlar Meta kabinetida, sotuvlar CRM'da alohida turardi va hisob qo'lda yuritilardi. Dashboard ikkala manbani bitta panelga yig'adi, serverda doimiy ishlaydi.\n\n(Demo matn: keyinroq o'z keysi bilan almashtiriladi.)",
